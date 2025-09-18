@@ -138,6 +138,33 @@ The application includes test setup with:
 - `@testing-library/jest-dom` for custom Jest matchers
 - `@testing-library/user-event` for user interaction testing
 
+### Test Coverage in App.test.tsx
+
+The main test file covers the following functionality:
+
+#### 🔍 **Search Functionality Test**
+
+- **Test Name**: "renders learn react link"
+- **Mock Data**: Uses 11 mock Naruto characters with complete data structure
+- **API Mocking**: Mocks the fetch call to simulate API responses
+
+#### **Test Scenarios Covered:**
+
+1. **Component Rendering**:
+
+   - Verifies the search input field renders correctly
+   - Checks for search input using `data-testid="searchInputId"`
+
+2. **Data Loading Verification**:
+
+   - Confirms mock characters are displayed after data loads
+   - Tests specific characters: Madara (`testId: m8lcyh`) and Itachi (`testId: ztx4vq`)
+
+3. **Search Filter Testing**:
+   - **Input Simulation**: Types "Madara" into the search field using `userEvent.type()`
+   - **Filter Validation**: Verifies Madara character remains visible after search
+   - **Exclusion Testing**: Confirms Itachi character is filtered out when searching for Madara
+
 ## 🔧 Development Features
 
 - **Hot Reload**: Automatic page refresh on code changes
